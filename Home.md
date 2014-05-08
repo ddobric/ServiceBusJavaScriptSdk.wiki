@@ -6,7 +6,7 @@ It provides following classes:
 2. Topic Client
 3. SubscriptionClient
 
-### Features
+### Supported Features
 * Sending of message to the queue
 * Reading of messages from queue
 * Sending of messages to Topic
