@@ -25,7 +25,6 @@ Following common features are not supported:
 * Access Control Service Authentication
 * Sessions
 * OnMessage pattern 
-* TTL on message/entity level
 * Management functionality
 
 
