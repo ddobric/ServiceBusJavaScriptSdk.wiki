@@ -1,6 +1,5 @@
-Welcome to the ServiceBusJavaScriptSdk wiki!
-This Java Script SDK provides support for most important commonly used Azure Service Bus features.
-It provides following classes:
+This SDK provides support for most important commonly used Azure Service Bus features for Java Script.
+It provides following artefacts:
 
 1. QueueClient
 2. Topic Client
