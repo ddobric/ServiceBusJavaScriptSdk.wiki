@@ -27,6 +27,7 @@ Following common features are not supported:
 * OnMessage pattern 
 * Management functionality
 
+[How to use Azure Java Script SDK?](https://github.com/ddobric/ServiceBusJavaScriptSdk/wiki/How-to-use-it%3F)
 
 
 
