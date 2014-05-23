@@ -7,6 +7,7 @@ This repository contains basically two things:
 Java Script SDK consists of two files:
 - servicebussdk-1.0.js 
 - servicebusjssdk-1.0.min.js
+
 Please use the first file to see full documentation of all classes and related functions.
 
 ### Sample Application
