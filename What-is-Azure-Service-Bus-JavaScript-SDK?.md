@@ -20,7 +20,6 @@ It provides following artefacts:
 ### Not supported features in this version
 Following common features are not supported:
 
-* Support for Service Bus for Windows Server
 * Access Control Service Authentication
 * Sessions
 * OnMessage pattern 
