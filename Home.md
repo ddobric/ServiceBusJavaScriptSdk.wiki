@@ -1,5 +1,5 @@
 Welcome to Service Bus Java Script SDK open source project.
-This project contains source code and sample solution of the SDK, which helps you to leverage Microsoft Azure Service Bus SDK via REST protocol.
+This project contains source code of the SDK and a sample solution, which helps you to leverage Microsoft Azure Service Bus SDK via REST protocol.
 
 [What is Azure Service Bus Java Script SDK?](https://github.com/ddobric/ServiceBusJavaScriptSdk/wiki/Welcome-to-JavaScript-SDK-for-Azure-Service-Bus)
 
