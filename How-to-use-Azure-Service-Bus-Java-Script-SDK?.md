@@ -22,8 +22,8 @@ Sample application consists of three pure HTML pages :Index.html, QueueSample.ht
 When the sample application is started the Index.html is loaded as welcome page. From there you can navigate to QueueSample, TopicSample and EventHubSample pages.
 These pages are very similar and describes all you can do with this SDK. You will notice, the only difference is in using of different entity artefacts.
 
- $("#btnSend").click(function () {
 
+          $("#btnSend").click(function () {
                 var msgBody = { "message": txtMsg.value, "id": 1234 };
                 var props = [{ 'Name': 'Property1', 'Value': 'Hello' }, { 'Name': 'Property2', 'Value': 1234 }]
 
