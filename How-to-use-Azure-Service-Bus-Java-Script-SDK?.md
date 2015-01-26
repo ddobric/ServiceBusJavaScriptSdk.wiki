@@ -5,7 +5,13 @@ This repository contains basically two things:
 
 ### Java Script SDK
 Java Script SDK consists of two files:
-- servicebussdk-1.0.js 
+
+Version 1.2
+- servicebusjssdk-1.2
+- servicebusjssdk-1.2.min
+
+Previous version 1.1 was built with:
+- servicebussdk-1.0.js (renamed in v1.2)
 - servicebusjssdk-1.0.min.js
 
 Please use the first file to see full documentation of all classes and related functions.
