@@ -7,7 +7,7 @@ Typically as every service in Microsoft Azure Service Bus provides a support for
 Following articles describe what is JavaScript SDK for Azure Service Bus.
 
 WIKI Article on Git:
-https://github.com/ddobric/ServiceBusJavaScriptSdk/wiki/Welcome-to-JavaScript-SDK-for-Azure-Service-Bus
+https://github.com/ddobric/ServiceBusJavaScriptSdk/wiki/What-is-Azure-Service-Bus-JavaScript-SDK%3F
 
 Damir's original announcements on http://developers.de:
 
