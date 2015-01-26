@@ -14,6 +14,7 @@ http://developers.de/blogs/damir_dobric/archive/2014/08/07/welcome-azure-service
 
 
 ### How to use Azure Java Script SDK?
-https://github.com/ddobric/ServiceBusJavaScriptSdk/wiki/How-to-use-Azure-Java-Script-SDK%3F
+Following URL describes how to use SBJSSDK:
+https://github.com/ddobric/ServiceBusJavaScriptSdk/wiki/How-to-use-Azure-Service-Bus-Java-Script-SDK%3F
 
 
