@@ -4,11 +4,13 @@ It provides following artefacts:
 1. QueueClient
 2. Topic Client
 3. SubscriptionClient
+4. EventHubClient
 
 ### Supported Features
 * Sending of message to the queue
 * Reading of messages from queue
 * Sending of messages to Topic
+* Sending of events to EventHub
 * Reading of messages from subscription
 * Abondon
 * PeekLock-Read/PeekDelete-Read
