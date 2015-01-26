@@ -10,11 +10,12 @@ WIKI Article on Git:
 https://github.com/ddobric/ServiceBusJavaScriptSdk/wiki/Welcome-to-JavaScript-SDK-for-Azure-Service-Bus
 
 Damir's original announcements on http://developers.de:
+
 Intro:
 http://developers.de/blogs/damir_dobric/archive/2014/08/07/welcome-azure-servicebus-javascript-sdk.aspx
+
 Jump Start:
 http://developers.de/blogs/damir_dobric/archive/2014/08/12/jumpstart-azure-service-bus-javascript-sdk.aspx
-
 
 
 ### How to use Azure Java Script SDK?
