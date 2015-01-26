@@ -17,6 +17,87 @@ Previous version 1.1 was built with:
 Please use the first file to see full documentation of all classes and related functions.
 
 ### Sample Application
-Sample application consists of three pure HTML pages :Index, QueueSample and TopicSample.
-When the sample application is started the Index.html is loaded as welcome page. From there you can navigate to QueueSample and TopicSample pages.
-These two pages are more or less identical. The only difference is in using of different entity artefacts.
+Sample application consists of three pure HTML pages :Index.html, QueueSample.html, TopicSample.html and EventHubSample.html.
+
+When the sample application is started the Index.html is loaded as welcome page. From there you can navigate to QueueSample, TopicSample and EventHubSample pages.
+These pages are very similar and describes all you can do with this SDK. You will notice, the only difference is in using of different entity artefacts.
+
+ $("#btnSend").click(function () {
+
+                var msgBody = { "message": txtMsg.value, "id": 1234 };
+                var props = [{ 'Name': 'Property1', 'Value': 'Hello' }, { 'Name': 'Property2', 'Value': 1234 }]
+
+                var msg = new BrokeredMessage(msgBody, props);
+
+                topicClient.sendMessage(msg, function (messagingResult) {
+                    $("#result").html(messagingResult.body);
+                });
+            });
+
+
+            $("#btnReceive").click(function () {
+                clear();
+                subscriptionClient.receiveMessage(function (messagingResult) {
+                    $("#result").html(messagingResult.brokeredMessage.body);
+                    if (messagingResult.brokeredMessage.properties != null &&
+                        messagingResult.brokeredMessage.properties.brokerProperties != null) {
+                        $("#msgId").html(messagingResult.brokeredMessage.properties.brokerProperties.MessageId);
+                        $("#lockUri").html(messagingResult.brokeredMessage.properties.Location);
+                    }
+                    else
+                        $("#msgId").html("No messages in queue.");
+                });
+            });
+
+            $("#btnPeekLock").click(function () {
+                clear();
+                subscriptionClient.peekLockMessage(function (messagingResult) {
+                    $("#result").html(messagingResult.brokeredMessage.body);
+                    if (messagingResult.brokeredMessage.properties != null &&
+                        messagingResult.brokeredMessage.properties.brokerProperties != null) {
+                        $("#msgId").html(messagingResult.brokeredMessage.properties.brokerProperties.MessageId);
+                        $("#txtMsgLockUri").val(messagingResult.brokeredMessage.properties.Location);
+                    }
+                });
+            });
+
+            $("#btnComplete").click(function () {
+             
+                subscriptionClient.completeMessage(txtMsgLockUri.value, function (messagingResult) {
+                    $("#result").html(messagingResult.brokeredMessage.body);
+                    if (messagingResult.brokeredMessage.properties != null &&
+                        messagingResult.brokeredMessage.properties.brokerProperties != null) {
+                        $("#msgId").html(messagingResult.brokeredMessage.properties.brokerProperties.MessageId);
+                        $("#lockUri").html(messagingResult.brokeredMessage.properties.Location);
+                    }
+                });
+                clear();
+            });
+
+
+            $("#btnAbandon").click(function () {
+               
+                subscriptionClient.abandonMessage(txtMsgLockUri.value, function (messagingResult) {
+                    $("#result").html(messagingResult.brokeredMessage.body);
+                    if (messagingResult.brokeredMessage.properties != null &&
+                        messagingResult.brokeredMessage.properties.brokerProperties != null) {
+                        $("#msgId").html(messagingResult.brokeredMessage.properties.brokerProperties.MessageId);
+                        $("#lockUri").html(messagingResult.brokeredMessage.properties.Location);
+                    }
+                });
+                clear();
+            });
+
+           $("#btnEventHubSend").click(function () {
+
+                var eventBody = { "temperature": "24", "area": "Frankfurt am Main" };
+
+                var msg = new EventData(eventBody);
+
+                clear();
+
+                ehClient.sendMessage(msg, function (messagingResult) {
+                    $("#result").html(messagingResult.result);
+                    $("#eventData").html(JSON.stringify(eventBody));
+                });
+            });
